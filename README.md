@@ -70,7 +70,7 @@ The videos and photographs provide visual evidence of selected robot activities.
 
 ## Project Documentation
 
-- [Final Exam Summary](../docs/final_exam_summary.md)
+- [Final Exam Summary](final_exam_summary.md)
 - [Source Code Documentation](source_code/README.md)
 
 ## Technologies
