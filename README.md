@@ -1,4 +1,4 @@
-# Sadia Ravat | Applied AI & Robotics Portfolio
+# Sadia Ravate | Applied AI & Robotics Portfolio
 
 Welcome to my Applied AI and Robotics portfolio.
 
