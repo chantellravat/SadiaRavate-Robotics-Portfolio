@@ -1,77 +1,97 @@
-# PiDog Robotics – Source Code
+# PiDog Robotics Project
 
 ## Project Overview
 
-This folder contains Python programs for the SunFounder PiDog quadruped robotics project.
+This project explores the SunFounder PiDog quadruped robot, powered by a Raspberry Pi. It demonstrates how Python programming, sensors, actuators, and robotic control work together to create interactive robot behaviors.
 
-The programs cover robot movement, posture control, sensor interaction, camera-based tracking, sound, balance, and keyboard control.
+The project was completed through hands-on classroom robotics exercises and documented as part of the Applied AI & Robotics program.
 
-The source code is organized into two categories: proposed individual programs and SunFounder-based example programs.
+## Project Features
 
-## 1. Individual PiDog Programs
+The PiDog project explores:
 
-These three programs were prepared as separate demonstrations of PiDog functions:
+- Robot movement and walking
+- Head positioning and control
+- LED lighting behavior
+- Sensor interaction and obstacle response
+- Camera-based face tracking
+- Balance and posture control
+- Sound and interactive behaviors
+- Keyboard-based robot control
 
-| File | Description |
+## Repository Structure
+
+| Folder | Contents |
 |---|---|
-| `robot_movement.py` | Basic robot movement and walking |
-| `head_movement.py` | Head positioning and movement |
-| `led_control.py` | LED lighting control |
+| `source_code/` | Python programs and PiDog examples |
+| `docs/` | Project summary and documentation |
+| `photos/` | Project and robot photographs |
+| `results/` | Project results and supporting materials |
+| `examples/` | Additional example materials |
 
-## 2. SunFounder PiDog Starter Examples
+## Source Code
 
-The following programs are based on examples and tutorials published by SunFounder.
+The `source_code/` folder contains individual PiDog program examples and SunFounder-based starter projects.
 
-| File | Description |
-|---|---|
-| `1_wake_up.py` | Wake-up routine and robot movements |
-| `3_patrol.py` | Patrol behavior and distance-based obstacle response |
-| `4_response.py` | Sensor-based reactions and interaction |
-| `5_rest.py` | Resting behavior and sound response |
-| `6_be_picked_up.py` | Detects when the robot is lifted |
-| `7_face_track.py` | Camera-based face detection and tracking |
-| `8_pushup.py` | Push-up movement demonstration |
-| `9_howling.py` | Howling and sound behavior |
-| `10_balance.py` | Balance-aware movement and posture control |
-| `11_keyboard_control_simplified.py` | Simplified keyboard control for robot actions |
+Examples include:
 
-**Attribution:** The SunFounder-based programs are starter examples or adaptations of the published tutorials. The simplified keyboard-control program is an adaptation, not the complete original SunFounder script.
+- `1_wake_up.py` – Wake-up routine
+- `3_patrol.py` – Patrol behavior
+- `4_response.py` – Sensor-based responses
+- `5_rest.py` – Resting behavior
+- `6_be_picked_up.py` – Lift detection
+- `7_face_track.py` – Face tracking
+- `8_pushup.py` – Push-up movement
+- `9_howling.py` – Howling behavior
+- `10_balance.py` – Balance demonstration
+- `11_keyboard_control_simplified.py` – Simplified keyboard control
 
-## 3. Technologies and Components
+Additional proposed programs cover robot movement, head movement, and LED control.
 
-- Python programming
+See the [Source Code README](source_code/README.md) for descriptions and testing notes.
+
+## Individual Contributions
+
+My contributions to this portfolio include:
+
+- Organizing the project repository and source files.
+- Selecting and documenting PiDog starter examples.
+- Preparing separate movement, head-control, and LED-control program examples.
+- Documenting robot capabilities and classroom activities.
+- Structuring the project materials for review and demonstration.
+
+SunFounder-based examples are credited in the source code documentation. Some programs are adaptations or proposed examples and require hardware testing.
+
+## Demonstration Evidence
+
+The project documentation is organized to include photographs, classroom videos, and supporting results where available.
+
+The videos and photographs provide visual evidence of selected robot activities. Not every program has been individually verified on the physical robot.
+
+## Project Documentation
+
+- [Final Exam Summary](../docs/final_exam_summary.md)
+- [Source Code Documentation](source_code/README.md)
+
+## Technologies
+
+- Python
 - Raspberry Pi
-- SunFounder PiDog robotics library
-- Servo motors and actuator control
-- Distance and touch sensors
-- Camera and computer vision
-- Inertial measurement unit (IMU)
-- LED lighting
-- Robot movement and posture control
+- SunFounder PiDog
+- Servo motors and actuators
+- Sensors and perception
+- Camera-based tracking
+- Robot movement and control
 
-## 4. Running the Programs
+## References
 
-These programs are intended for the Raspberry Pi environment configured for the SunFounder PiDog.
+- [SunFounder PiDog Documentation](https://docs.sunfounder.com/projects/pidog/en/latest/)
+- [SunFounder PiDog GitHub Repository](https://github.com/sunfounder/pidog)
 
-Before running a program:
+## Author
 
-1. Make sure the PiDog hardware is assembled and calibrated.
-2. Install the required PiDog libraries and dependencies.
-3. Check that the required sensors, camera, and other components are connected.
-4. Run the selected Python program from the Raspberry Pi terminal.
+Sadia Ravate
 
-Example:
+Applied AI & Robotics Portfolio
 
-```bash
-sudo python3 1_wake_up.py
-```
-
-For continuous programs, use `Ctrl+C` to stop execution.
-
-The exact dependencies and commands may vary by program and installed PiDog library version.
-
-## 5. Testing and Verification
-
-The programs are included for project documentation and learning.
-
-Hardware testing is required to verify that each program works correctly with the installed PiDog
+[GitHub Profile](https://github.com/chantellravat)
