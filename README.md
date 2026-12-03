@@ -1,47 +1,45 @@
-# Sadia Ravate | Applied AI & Robotics Portfolio
 
-Welcome to my Applied AI and Robotics portfolio.
+# PiDog Robotics Project
 
-This repository showcases my academic work, robotics coursework, programming exercises, and practical projects.
+## Project Overview
 
-## Featured Project
+This project documents my hands-on robotics coursework using the SunFounder PiDog quadruped robot.
 
-### PiDog Robotics Project
+The project explores robot movement, head positioning, LED control, actuators, sensors, and autonomous robotics concepts.
 
-A hands-on robotics project using the SunFounder PiDog quadruped robot.
+## Project Demonstrations
 
-**Topics covered:**
-- Robotics fundamentals
-- Sensors and perception
-- Computer vision
-- Robot kinematics and motion
-- Actuators and control systems
-- Path planning and navigation
-- Object detection and recognition
-- Robot learning
-- Localization and mapping
-- ROS 2 and integration
-- Human-robot interaction and safety
-- Robot manipulation and grasping
+| Program | Description |
+|---|---|
+| robot_movement.py | Walking and turning |
+| head_movement.py | Head positioning |
+| led_control.py | LED behavior |
 
-## Repository Structure
+## Project Structure
 
-- `PiDog-Robotics/` – PiDog project documentation
-- `source_code/` – Python source code
-- `examples/` – Classroom exercises
-- `photos/` – Project photographs and videos
-- `results/` – Demonstration observations
+- `source_code/` - Python programs
+- `examples/` - Classroom robotics exercises
+- `photos/` - Classroom photos and videos
+- `results/` - Demonstration observations
+- `INSTALLATION.md` - Setup instructions
 
-## Technologies
+## Installation
 
-- Python
-- Raspberry Pi
-- SunFounder PiDog
-- Computer Vision
-- Robotics and Autonomous Systems
+See [Installation Guide](INSTALLATION.md).
 
-## About
+## Source Code
 
-Applied AI & Robotics student developing practical skills in robotics, programming, and intelligent systems.
+- [Robot Movement](source_code/robot_movement.py)
+- [Head Movement](source_code/head_movement.py)
+- [LED Control](source_code/led_control.py)
 
-GitHub: https://github.com/chantellravat
+## Learning Outcomes
+
+- Understanding quadruped robot hardware
+- Exploring robot movement and control
+- Understanding actuators and servo movement
+- Exploring robotics programming concepts
+
+## Future Improvements
+
+Further testing of sensor-based behaviors, autonomous navigation, and robot interaction.
