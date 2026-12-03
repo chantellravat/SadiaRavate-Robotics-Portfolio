@@ -1,0 +1,2 @@
+# SunFounder PiDog Python library
+pidog
